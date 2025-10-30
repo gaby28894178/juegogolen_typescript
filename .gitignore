@@ -1,0 +1,75 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Lockfiles (optional to ignore if you commit them)
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Build output
+dist/
+build/
+out/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Misc caches
+.cache/
+.parcel-cache/
+
+# Optional: compiled JS (if your repo contains both src and compiled output)
+**/dist
+**/build
+
+# Temporary
+*.local
+*.tmp
+
+# VS Code workspace settings
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains
+out/
+.idea/
+
+# Windows image file cache
+ehthumbs.db
+
+# Optional: test coverage
+coverage/
+
+# Debug
+node_modules/.cache/
+
+# keep the repository clean
+.DS_Store
+thumbs.db
+
+# End of file
